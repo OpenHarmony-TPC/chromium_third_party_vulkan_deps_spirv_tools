@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "SPIRV-Tools",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "f410b3c178740f9f5bd28d5b22a71d4bc10acd49",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/KhronosGroup/SPIRV-Tools@f410b3c178740f9f5bd28d5b22a71d4bc10acd49",
+        "Description": "第三方软件spirv-tools，SPIR-V模块处理工具"
+    }
+]
